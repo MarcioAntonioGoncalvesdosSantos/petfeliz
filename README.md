@@ -144,3 +144,5 @@ npm run build          # gera a pasta dist/ (o que a Vercel publica)
   WhatsApp abre a conversa com a mensagem pronta, quem envia é a pessoa.
 - Horário de funcionamento exibido (Seg–Sáb, 8h às 18h) é o do prompt; a agenda
   de consultas aceita 08h às 20h, também conforme o prompt.
+
+> Site em produção: https://petfeliz-vercel-supabase.vercel.app — WhatsApp (41) 99928-6936, Rua Padre Estanislau Trzebiatowski, 470 - Curitiba - PR.
