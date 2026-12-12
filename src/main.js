@@ -121,7 +121,7 @@ function landing() {
       </div>
     </div></section>
   </main>
-  <footer>PetFeliz 🐾<br/>Feito com ❤️ para quem ama seus pets</footer>
+  <footer>PetFeliz 🐾 © ${new Date().getFullYear()}<br/>Feito com ❤️ para quem ama seus pets</footer>
   ${waFloat()}`
 }
 
