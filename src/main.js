@@ -115,7 +115,7 @@ function landing() {
       <p class="section-sub">Passe aqui ou chame no WhatsApp — a gente responde rapidinho.</p>
       <div class="contact-grid">
         <div class="card"><div class="icon">📍</div><h3>Endereço</h3><p>Rua Padre Estanislau Trzebiatowski, 470 - Curitiba - PR</p></div>
-        <div class="card"><div class="icon">🕗</div><h3>Horário</h3><p>Seg a Sáb, das 8h às 18h</p></div>
+        <div class="card"><div class="icon">🕗</div><h3>Horário</h3><p>Seg a Sáb, das 8h às 20h</p></div>
         <div class="card"><div class="icon">📞</div><h3>Telefone</h3><p>(41) 99928-6936</p>
           <a class="btn btn-wa btn-sm" href="${waLink()}" target="_blank" rel="noopener">${WA_SVG} Falar no WhatsApp</a></div>
       </div>
